@@ -87,3 +87,6 @@ E-Solution-Hub/
 ## 👨‍💻 License & Usage
 
 Developed as a college front-end web development portfolio project. Free to use for educational and learning purposes.
+
+## web link
+https://arvindmax21.github.io/e-solution-hub/
